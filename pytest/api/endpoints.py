@@ -1,4 +1,4 @@
-POST = "/posts"
+POSTS = "/posts"
 COMMENTS = "/comments"
 ALBUMS = "/albums"
 PHOTOS = "/photos"

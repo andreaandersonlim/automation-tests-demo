@@ -6,4 +6,4 @@ clean-cache:
 	@echo "Cache cleaned."
 
 test:
-	@uv run -m pytest
+	@uv run pytest
